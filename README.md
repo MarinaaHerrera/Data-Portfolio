@@ -1,16 +1,13 @@
-# 📊 Data Analytics Portfolio
+# Marina Herrera: Data Analytics Portfolio
 
-Welcome to my portfolio! Here you will find projects demonstrating my ability to extract insights, build data pipelines, and drive strategic business decisions. 
+I'm a data analyst with an MSBA from Florida State University. I work with Python, SQL, Tableau, Power BI and Snowflake, and I'm open to remote roles.
 
-## 📁 Project Index
+## Projects
 
-| Project Name | Business Objective | Tech Stack | Status | Repository |
-| :--- | :--- | :--- | :--- | :--- |
-| **NYC Airbnb Market Dynamics** | Identifying pricing anomalies and regulatory non-compliance. | Python, SQL, Tableau | `[Done]` | [View Project](https://github.com/MarinaaHerrera/Airbnb-Regulatory-Compliance-NYC) |
-| **Statistical Estimation** | Applying hypothesis testing to demographic data. | Python (SciPy) | `[Done]` | [View Project](https://github.com/MarinaaHerrera/Statistical-Estimation-Python) |
-| **Business Intelligence** | Geospatial risk analysis and disaster mapping. | Tableau | `[Done]` | [View Project](https://github.com/MarinaaHerrera/Business-Intelligence-Tableau) |
-| **Predictive Modeling** | Forecasting revenue and business trends using Time Series and Linear Regression. | Python (Scikit-Learn) | `[Planned]` | *Link Coming Soon* |
-| **Prescriptive Analytics** | Modeling business risk and strategy using Monte Carlo Simulations. | Python (NumPy) | `[Planned]` | *Link Coming Soon* |
+| Project | What it answers | Tools |
+| :--- | :--- | :--- |
+| [NYC Airbnb Listings and Housing Code Violations](https://github.com/MarinaaHerrera/Airbnb-Regulatory-Compliance-NYC) | Which boroughs have the most Airbnb activity in buildings with code violations? Matches 20,758 listings against 10.5 million violation records. | Python (Pandas, SciPy, scikit-learn) |
+| [Statistical Estimation and Hypothesis Testing](https://github.com/MarinaaHerrera/Statistical-Estimation-Python) | Is a result real, and is it big enough to matter? Eight worked business problems. | Python (Pandas, SciPy, statsmodels) |
 
----
-*Feel free to explore the repositories linked above to see the code, data visualizations, and executive summaries for each project.*
+## Contact
+[LinkedIn](https://www.linkedin.com/in/marina-herrera) | [GitHub profile](https://github.com/MarinaaHerrera)
