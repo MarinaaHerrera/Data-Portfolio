@@ -1,6 +1,6 @@
 # Marina Herrera: Data Analytics Portfolio
 
-I'm a data analyst with an MSBA background from Florida State University. I work with Python, SQL, Tableau, Power BI and Snowflake, and I'm open to remote roles.
+I'm a data analyst with an MSBA from Florida State University. I work with Python, SQL, Tableau, Power BI and Snowflake, and I'm open to remote roles.
 
 ## Projects
 
